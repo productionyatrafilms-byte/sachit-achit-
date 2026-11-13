@@ -1,0 +1,212 @@
+/* Shared by every page: font, palette, gradient backdrop, white frame border,
+   title card and back button. Page-specific rules live in <page>.css. */
+
+@font-face {
+    font-family: "Baloo";
+    src: url("../../fonts/Baloo-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Sans Gujarati";
+    src: url("../../fonts/NotoSansGujarati-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Sans Gujarati";
+    src: url("../../fonts/NotoSansGujarati-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --page-bg-color: #ffffff;
+    --gold-0: #ffde66;
+    --gold-1: #ffd44c;
+    --gold-2: #ffca33;
+    --gold-3: #ffc119;
+    --gold-4: #ffbc0d;
+    --gold-5: #ffb700;
+    --purple: #8a38f5;
+    --brown-text: #ce4b00;
+    --orange-text: #d84c00;
+    --white: #ffffff;
+    --shadow-title: rgba(216, 76, 0, 0.39);
+    --shadow-text: rgba(0, 0, 0, 0.25);
+    --font-momo: "Baloo", "Nirmala UI", "Noto Sans Devanagari", sans-serif;
+}
+
+body {
+    font-family: var(--font-momo);
+}
+
+/* English + Hindi use Baloo (via --font-momo); Gujarati uses Noto Sans Gujarati. */
+
+.gujrati {
+    font-family: "Noto Sans Gujarati", "Nirmala UI", sans-serif;
+    font-weight: 700;
+}
+
+/* Page-level backdrop: the gold gradient fills the whole window (so a window taller than
+   the stage never shows a white bar) and the white 14px border hugs the window edges.
+   The stage is centred vertically inside .main-container. */
+
+body {
+    background: radial-gradient(ellipse 50% 50% at 50% 50%,
+            var(--gold-0) 0%,
+            var(--gold-1) 25%,
+            var(--gold-2) 50%,
+            var(--gold-3) 75%,
+            var(--gold-4) 87.5%,
+            var(--gold-5) 100%) no-repeat fixed;
+    background-color: var(--gold-5);
+}
+
+.page-bg {
+    opacity: 0;
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 0.729vw solid var(--white);
+    border-radius: 0.729vw;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.main-container {
+    align-content: center;
+}
+
+.stage-gradient,
+.frame-border {
+    display: none;
+}
+
+/* Title card (the translucent plate behind the heading) */
+
+.title-card {
+    position: absolute;
+    left: 30.649%;
+    top: 1.763%;
+    width: 39.99%;
+    border-radius: 1.146vw;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0.313vw 0.401vw var(--shadow-title);
+}
+
+.title-card::before {
+    content: "";
+    display: block;
+    padding-top: 14.61%;
+}
+
+.title-text {
+    position: absolute;
+    left: 50.645%;
+    top: 4.466%;
+    width: 38.81%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-family: var(--font-momo);
+    font-weight: 400;
+    font-size: 2.24vw;
+    line-height: 2.7vw;
+    color: var(--purple);
+    text-shadow: 0 0.156vw 0.156vw var(--shadow-text);
+    white-space: nowrap;
+}
+
+/* Home button */
+
+.back-btn {
+    position: absolute;
+    left: 2.656%;
+    top: 2.705%;
+    width: 4.583%;
+    line-height: 0;
+    display: block;
+    z-index: 20;
+}
+
+.back-btn img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------- Language toggle, as in the Figma frame ----------
+   White pill with three circles holding a purple Baloo letter; the selected language is
+   filled purple. Everything is in vw and the rings are inset box-shadows (not borders, which
+   browsers round to whole pixels), so it scales identically at any window size. */
+
+#langSelect {
+    top: 1.856vw;
+    right: 2.708vw;
+}
+
+#language {
+    background-color: var(--white);
+    border: 0;
+    border-radius: 12.6vw;
+    box-shadow: 0 0.208vw 0.104vw var(--shadow-text);
+    width: 7.969vw;
+    padding: 0.4vw 0.417vw;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#langSelect label {
+    padding: 0 !important;
+    margin: 0;
+    display: block !important;
+    cursor: pointer;
+}
+
+/* Circle: width in vw, height from ::before (square), letter centred with flex. */
+
+#langSelect label span {
+    position: relative;
+    box-sizing: border-box;
+    width: 2.083vw;
+    padding: 0.18vw 0 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--white);
+    box-shadow: inset 0 0 0 0.13vw var(--purple);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Baloo", sans-serif;
+    font-size: 1.5vw;
+    line-height: 1;
+    color: var(--purple);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#langSelect label span::before {
+    content: "";
+    display: block;
+    width: 0;
+    padding-top: calc(100% - 0.18vw);
+}
+
+#langSelect input:checked + span {
+    background: var(--purple);
+    color: var(--white);
+    border: 0;
+}

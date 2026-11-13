@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sachit-Achit</title>
+    <link
+      rel="stylesheet"
+      href="./assets/plugins/swiper/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/frame.css" />
+    <link rel="stylesheet" href="./assets/css/index.css" />
+  </head>
+
+  <body id="body">
+    <div id="langSelect">
+      <div id="language">
+        <label
+          ><input
+            type="radio"
+            onclick="val('English')"
+            name="lang"
+            id="en"
+            value="English"
+          />
+          <span>E</span>
+        </label>
+        <label
+          ><input
+            type="radio"
+            onclick="val('Hindi')"
+            name="lang"
+            id="hi"
+            value="Hindi"
+          />
+          <span>H</span>
+        </label>
+        <label
+          ><input
+            type="radio"
+            onclick="val('Gujrati')"
+            name="lang"
+            id="gu"
+            value="Gujrati"
+          />
+          <span>G</span>
+        </label>
+      </div>
+    </div>
+
+    <img class="page-bg" src="./assets/images/background.png" alt="" />
+
+    <div class="main-container">
+      <div class="stage" id="stage">
+        <img
+          class="stage-spacer"
+          src="./assets/images/stage-spacer.png"
+          alt=""
+        />
+
+        <div class="stage-gradient"></div>
+
+        <a class="menu-circle menu-circle-1" href="./why-sachit.html">
+          <span class="menu-circle-disc"></span><span class="menu-circle-ring"></span>
+          <p class="menu-circle-text"><span class="english"><span class="menu-circle-number">1.</span>Why should we avoid Sachit food?</span><span class="hindi"><span class="menu-circle-number">1.</span>Why should we avoid Sachit food?</span><span class="gujrati"><span class="menu-circle-number">1.</span>Why should we avoid Sachit food?</span></p>
+        </a>
+        <a class="menu-circle menu-circle-2" href="./water-achit.html">
+          <span class="menu-circle-disc"></span><span class="menu-circle-ring"></span>
+          <p class="menu-circle-text"><span class="english"><span class="menu-circle-number">2.</span>How to make water Achit?</span><span class="hindi"><span class="menu-circle-number">2.</span>How to make water Achit?</span><span class="gujrati"><span class="menu-circle-number">2.</span>How to make water Achit?</span></p>
+        </a>
+        <a class="menu-circle menu-circle-3" href="./food-achit.html">
+          <span class="menu-circle-disc"></span><span class="menu-circle-ring"></span>
+          <p class="menu-circle-text"><span class="english"><span class="menu-circle-number">3.</span>How to make food Achit?</span><span class="hindi"><span class="menu-circle-number">3.</span>How to make food Achit?</span><span class="gujrati"><span class="menu-circle-number">3.</span>How to make food Achit?</span></p>
+        </a>
+        <a class="menu-circle menu-circle-4" href="./what-to-do.html">
+          <span class="menu-circle-disc"></span><span class="menu-circle-ring"></span>
+          <p class="menu-circle-text"><span class="english"><span class="menu-circle-number">4.</span>What should we do?</span><span class="hindi"><span class="menu-circle-number">4.</span>What should we do?</span><span class="gujrati"><span class="menu-circle-number">4.</span>What should we do?</span></p>
+        </a>
+
+        <div class="plate-group">
+          <div class="veg-ring"></div>
+
+          <img class="veg veg-salt" src="./assets/images/salt.png" alt="Salt" />
+          <img
+            class="veg veg-orange"
+            src="./assets/images/orange.png"
+            alt="Orange"
+          />
+          <img
+            class="veg veg-chilli"
+            src="./assets/images/chilli.png"
+            alt="Red chilli"
+          />
+          <img
+            class="veg veg-bellpepper"
+            src="./assets/images/bellpepper.png"
+            alt="Red bell pepper"
+          />
+          <img
+            class="veg veg-flower"
+            src="./assets/images/flower.png"
+            alt="Flower"
+          />
+          <img
+            class="veg veg-lemon"
+            src="./assets/images/lemon.png"
+            alt="Lemon"
+          />
+          <img
+            class="veg veg-zucinni"
+            src="./assets/images/zucinni.png"
+            alt="Zucchini"
+          />
+          <img
+            class="veg veg-onion"
+            src="./assets/images/onion.png"
+            alt="Red onion"
+          />
+          <img
+            class="veg-thali"
+            src="./assets/images/thali.png"
+            alt="Thali with curry, rice and rotis"
+          />
+        </div>
+
+        <div class="drag-bar"></div>
+        <div
+          class="drag-handle"
+          id="dragHandle"
+          role="slider"
+          aria-label="Drag"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+          tabindex="0"
+        ></div>
+        <p class="drag-label">
+          <span class="english">Drag</span>
+          <span class="hindi">Drag</span>
+          <span class="gujrati">Drag</span>
+        </p>
+
+        <div class="title-card reveal-item"></div>
+        <h1 class="title-text title-main reveal-item">
+          <span class="english">SACHIT-ACHIT</span>
+          <span class="hindi"> सचित्त - अचित्त </span>
+          <span class="gujrati">સચિત્ત - અચિત્ત </span>
+        </h1>
+
+        <p class="def-left reveal-item">
+          <span class="english">
+            <span class="def-key">‘Sa’+’chit’</span> means ‘with consciousness’
+            (Jeev) - all consumables and durables that are still alive, ex.
+            Unboiled water, raw vegetables, flowers, and salt are Sachit.
+          </span>
+
+          <span class="hindi">
+            <span class="def-key">'स'+'चित्त'</span> का अर्थ है 'चेतना (जीव) के
+            साथ' - सभी उपभोग्य वस्तुएं जो अभी भी जीवित हैं।, जैसे कच्चा पानी,
+            कच्ची सब्जियां, फूल और नमक सचित्त हैं।
+          </span>
+
+          <span class="gujrati">
+            <span class="def-key">‘સ’+ચિત્ત’</span> નો અર્થ છે ‘ચેતના સાથે’
+            (જીવ) - તમામ ઉપભોગ્ય પદાર્થો કે જે હજી જીવંત છે. કાચું પાણી, કાચા
+            શાકભાજી, ફૂલ અને મીઠું સચિત્ત છે.
+          </span>
+        </p>
+
+        <p class="def-right reveal-item">
+          <span class="english">
+            <span class="def-key-small">‘</span
+            ><span class="def-key">‘A’+’chit’</span> means<br />‘without
+            consciousness’ (Ajeev)
+          </span>
+
+          <span class="hindi">
+            <span class="def-key-small">‘</span
+            ><span class="def-key">'अ'+चित्त'</span> का अर्थ है<br />'चेतना
+            रहित' (अजीव)
+          </span>
+
+          <span class="gujrati">
+            <span class="def-key-small">‘</span
+            ><span class="def-key">‘અ’+’ચિત્ત’</span> એટલે<br />‘ચેતના વિના’
+            (અજીવ)
+          </span>
+        </p>
+
+        <a class="back-btn reveal-item" href="./index.html"
+          ><img src="./assets/images/home.png" alt="Home"
+        /></a>
+
+        <a
+          class="next-btn reveal-item"
+          href="./why-sachit.html"
+          aria-label="Next"
+        >
+          <span class="next-chevron next-chevron-top"></span>
+          <span class="next-chevron next-chevron-bottom"></span>
+        </a>
+
+        <div class="frame-border"></div>
+      </div>
+    </div>
+
+    <script src="./assets/plugins/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/sounds.js"></script>
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/index.js"></script>
+  </body>
+</html>

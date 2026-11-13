@@ -1,0 +1,358 @@
+/* Topic pages (why-sachit, water-achit, food-achit, what-to-do) — one shared layout.
+   Content comes from assets/js/data.js via assets/js/slides.js. */
+
+/* ---------- Video pill + Swiper (videos are 1280x720, 16:9) ---------- */
+
+.image-pill {
+    position: absolute;
+    left: 23.77vw;
+    top: 17.565%;
+    width: 52.382vw;
+    border: 0.417vw solid var(--white);
+    border-radius: 16.76vw;
+    background: #d9d9d9;
+    box-shadow: 0 0.625vw 1.188vw rgba(206, 75, 0, 0.45);
+    overflow: hidden;
+    line-height: 0;
+}
+
+/* The pill keeps a fixed 16:10 window (videos are 16:9, cropped slightly at the sides) (vw width, ratio from padding) whatever the video does. */
+
+.image-pill::before {
+    content: "";
+    display: block;
+    padding-top: 60%;
+}
+
+.image-swiper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.image-swiper .swiper-wrapper,
+.image-swiper .swiper-slide {
+    height: 100%;
+}
+
+.image-swiper .swiper-slide {
+    line-height: 0;
+}
+
+.slide-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---------- Prev / next arrows ---------- */
+
+.btn-prev,
+.btn-next {
+    position: absolute;
+    top: 43.306%;
+    width: 3.527%;
+    line-height: 0;
+    cursor: pointer;
+    z-index: 20;
+    transition: opacity 0.3s ease;
+    left: 79.493%;
+}
+
+.btn-prev {
+    left: 16.901%;
+}
+
+.btn-next {
+    left: 79.493%;
+}
+
+.btn-prev img,
+.btn-next img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.btn-prev.swiper-button-disabled,
+.btn-next.swiper-button-disabled {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ---------- Caption ---------- */
+
+.caption-card {
+    position: absolute;
+    left: 7.894%;
+    top: 82.206%;
+    width: 84.211%;
+    border: 0.156vw solid var(--white);
+    border-radius: 1.198vw;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0.208vw 0.359vw rgba(215, 69, 20, 0.44);
+}
+
+.caption-card::before {
+    content: "";
+    display: block;
+    padding-top: 8.713%;
+}
+
+.caption-swiper {
+    position: absolute;
+    left: 9.989%;
+    top: 89.616%;
+    width: 81.003%;
+    transform: translateY(-50%);
+    z-index: 5;
+}
+
+.caption-swiper .swiper-wrapper {
+    height: auto;
+}
+
+.caption-swiper .swiper-slide {
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.caption-text {
+    width: 100%;
+    text-align: center;
+    font-family: var(--font-momo);
+    font-weight: 400;
+    font-size: 1.667vw;
+    line-height: 2vw;
+    color: var(--brown-text);
+}
+
+/* ---------- Side tabs ---------- */
+
+.side-tab {
+    text-decoration: none;
+    position: absolute;
+    left: 83.229%;
+    width: 16.146%;
+    overflow: hidden;
+    display: block;
+}
+
+.side-tab::before {
+    content: "";
+    display: block;
+    padding-top: 29%;
+}
+
+.side-tab-1 {
+    top: 28.531%;
+}
+
+.side-tab-2 {
+    top: 38.905%;
+}
+
+.side-tab-3 {
+    top: 49.278%;
+}
+
+.side-tab-4 {
+    top: 59.651%;
+}
+
+.side-tab-plate {
+    position: absolute;
+    left: 76.08%;
+    width: 110%;
+    top: 0;
+    bottom: 0.13%;
+    background: var(--white);
+    border-radius: 5vw 0 0 5vw;
+}
+
+.side-tab-dot {
+    position: absolute;
+    left: 78.01%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20.7%;
+    border-radius: 50%;
+    background: var(--purple);
+}
+
+.side-tab-dot::before {
+    content: "";
+    display: block;
+    padding-top: 100%;
+}
+
+.side-tab-number {
+    position: absolute;
+    left: 87.65%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-momo);
+    font-weight: 400;
+    font-size: 1.875vw;
+    line-height: 1.6vw;
+    color: var(--white);
+    text-align: center;
+}
+
+.side-tab-label {
+    position: absolute;
+    left: 110.12%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: var(--font-momo);
+    font-weight: 400;
+    font-size: 1.2vw;
+    line-height: 1.3vw;
+    color: #424242;
+    text-align: center;
+    width: 9.6vw;
+    margin: 0;
+    text-wrap: balance;
+}
+
+.side-tab-label .hindi,
+.side-tab-label .gujrati {
+    font-size: 1.05vw;
+    line-height: 1.4vw;
+}
+
+.side-tab-label .gujrati {
+    line-height: 1.5vw;
+}
+
+/* Hover: the tab slides out to the left, widening the white pill so the label beside the
+   numbered circle comes into view. The container stays 310px wide so it keeps the hover. */
+
+.side-tab > * {
+    transition: translate 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.side-tab:hover > * {
+    translate: -11.7vw 0;
+}
+
+.side-tab-plate {
+    transition: translate 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.side-tab {
+    cursor: pointer;
+}
+
+/* ---------- Page entrance: image pill + caption box slide in from the top together ---------- */
+
+@keyframes enter-from-top {
+    from {
+        translate: 0 -56vw;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}
+
+.image-pill,
+.caption-card,
+.caption-swiper {
+    animation: enter-from-top 1s cubic-bezier(0.4, 0, 0.2, 1) 0.1s both;
+}
+
+/* ---------- Page height: this page's stage is trimmed to 978px (frame y 20..998), like
+   Gyan Panchami, so it scrolls very little. Shared header items are re-based here. ---------- */
+
+.title-card {
+    top: 1.875%;
+}
+
+.title-text {
+    top: 4.748%;
+}
+
+.back-btn {
+    top: 2.876%;
+}
+
+/* ---------- End-of-topic link (last slide -> pranam.html) ---------- */
+
+.pranam-end-link {
+    position: absolute;
+    right: 3%;
+    top: 74%;
+    width: 8vw;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.85);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.pranam-end-link.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+    animation: pranam-pop 1.2s ease-in-out infinite;
+}
+
+.pranam-end-link img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pranam-end-link-label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.3vw;
+    line-height: 1.6vw;
+    text-align: center;
+    padding-right: 1.2vw;
+    white-space: nowrap;
+}
+
+@keyframes pranam-pop {
+    0%,
+    100% {
+        transform: scale(0.85);
+    }
+
+    50% {
+        transform: scale(1);
+    }
+}
+
+/* Hindi / Gujarati captions need more leading than English. */
+
+.caption-text .hindi {
+    line-height: 2.5vw;
+}
+
+.caption-text .gujrati {
+    line-height: 2.8vw;
+}
+
+/* First tab ("Why should we avoid Sachit food?") fits on two lines. */
+
+.side-tab-1 .side-tab-label {
+    width: 10.2vw;
+}
+
+.side-tab-1 .side-tab-label .english {
+    font-size: 1.05vw;
+}

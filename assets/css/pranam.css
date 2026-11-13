@@ -1,0 +1,139 @@
+/* pranam.html — adapted from Gyan Panchami's pranam page: circular masked video inside the
+   pranam frame, popping Home button. Sits in the shared stage (gold page backdrop). */
+
+.pranam-container {
+    position: absolute;
+    width: 45vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pranam-container > .pranam-img {
+    position: relative;
+    width: 85%;
+    display: block;
+}
+
+.pranam-container > .pranam-img > img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pranam-img .pranam-title {
+    z-index: 15;
+    position: absolute;
+    top: 2.6%;
+    left: 50%;
+    font-family: var(--font-momo);
+    font-size: 3.4vw;
+    line-height: 4vw;
+    transform: translateX(-50%);
+    color: #802922;
+    white-space: nowrap;
+}
+
+/* Circle behind the video; ::before gives it a square shape without a fixed height. */
+
+.pranam-video {
+    position: absolute;
+    left: 50%;
+    top: 49%;
+    transform: translate(-50%, -50%);
+    width: 28vw;
+    border-radius: 50%;
+    background-color: #f6f6f6;
+    background-image: url("../images/pranam-bg-1.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.pranam-video::before {
+    content: "";
+    display: block;
+    padding-top: 100%;
+}
+
+/* The video is cropped to a near-square window (cover) and its edges fade out. */
+
+.pranam-video-crop {
+    position: absolute;
+    top: 8.5%;
+    left: 5%;
+    width: 82%;
+    height: 83%;
+    overflow: hidden;
+}
+
+.pranam-video-crop video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    mask-image:
+        linear-gradient(to bottom,
+            transparent 0%,
+            rgba(0, 0, 0, 0.8) 2%,
+            rgba(0, 0, 0, 0.95) 4%,
+            black 6%,
+            black 90%,
+            rgba(0, 0, 0, 0.95) 96%,
+            rgba(0, 0, 0, 0.8) 98%,
+            transparent 100%),
+        linear-gradient(to right,
+            transparent 0%,
+            rgba(0, 0, 0, 0.8) 2%,
+            rgba(0, 0, 0, 0.95) 4%,
+            black 6%,
+            black 90%,
+            rgba(0, 0, 0, 0.95) 96%,
+            rgba(0, 0, 0, 0.8) 98%,
+            transparent 100%);
+    mask-composite: intersect;
+    mask-repeat: no-repeat;
+    mask-size: 100% 100%;
+}
+
+/* Home button under the frame */
+
+.pranam-container .home-btn-1 {
+    position: absolute;
+    top: 88%;
+    left: 50%;
+    transform: translateX(-50%) scale(1);
+    width: 15vw;
+    transition: transform 0.2s ease;
+    transform-origin: center center;
+    text-decoration: none;
+    display: block;
+}
+
+.pranam-container .home-btn-1:hover {
+    transform: translateX(-50%) scale(1.15);
+}
+
+.pranam-container .home-btn-1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.home-btn-1 .home-btn-1-label {
+    z-index: 15;
+    position: absolute;
+    top: 45%;
+    left: 38%;
+    font-family: var(--font-momo);
+    font-size: 2.5vw;
+    line-height: 3vw;
+    transform: translateY(-50%);
+    color: #802922;
+    white-space: nowrap;
+}

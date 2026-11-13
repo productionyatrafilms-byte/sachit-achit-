@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to make food Achit?</title>
+    <link rel="stylesheet" href="./assets/plugins/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/frame.css">
+    <link rel="stylesheet" href="./assets/css/topic.css">
+</head>
+
+<body id="body" data-topic="3">
+
+    <div id="langSelect">
+        <div id="language">
+            <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English">
+                <span>E</span>
+            </label>
+            <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi">
+                <span>H</span>
+            </label>
+            <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati">
+                <span>G</span>
+            </label>
+        </div>
+    </div>
+
+    <img class="page-bg" src="./assets/images/background.png" alt="">
+
+    <div class="main-container">
+        <div class="stage" id="stage">
+            <img class="stage-spacer" src="./assets/images/why-stage-spacer.png" alt="">
+
+            <div class="title-card"></div>
+            <h1 class="title-text" id="topicTitle"></h1>
+
+            <a class="back-btn" href="./index.html"><img src="./assets/images/home.png" alt="Home"></a>
+
+            <div class="image-pill">
+                <div class="swiper image-swiper">
+                    <div class="swiper-wrapper" id="videoSlides"></div>
+                </div>
+            </div>
+
+            <div class="btn-prev"><img src="./assets/images/prev.png" alt="Previous"></div>
+            <div class="btn-next"><img src="./assets/images/next.png" alt="Next"></div>
+
+            <div class="caption-card"></div>
+            <div class="swiper caption-swiper">
+                <div class="swiper-wrapper" id="captionSlides"></div>
+            </div>
+
+            <div id="sideTabs"></div>
+        </div>
+    </div>
+
+    <script src="./assets/plugins/swiper/swiper-bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.7.1.js"></script>
+    <script src="./assets/js/custom.js"></script>
+    <script src="./assets/js/sounds.js"></script>
+    <script src="./assets/js/data.js"></script>
+    <script src="./assets/js/slides.js"></script>
+</body>
+
+</html>
