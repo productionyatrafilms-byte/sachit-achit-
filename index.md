@@ -51,9 +51,9 @@ reveal is `--reveal` (0 / 1).
 | `bellpepper.png` | Layer 11 | 242x244 |
 | `lemon.png` | Layer 12 | 149x167 |
 | `zucinni.png` | Layer 14 | 355x452 |
-| `onion.png` | Layer 15 | 218x241 |
+| `smalllemon.png` | Layer 15 (replaces onion) | 122x132 |
 | `thali.png` | Layer 16 (already clipped, carries its orange glow) | 583x1058 |
-| `flower.png` | Layer 17 | 170x167 |
+| `lettuce.png` | Layer 17 (replaces flower) | 309x352 |
 | `home.png` | HomeButton `1:22` | 88x80 |
 
 Veg shadows (`Ellipse19/20/21/22/23`, `Group 1321314386`, `Ellipse1`) are SVG blobs

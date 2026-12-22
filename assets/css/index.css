@@ -415,44 +415,40 @@
 /* generated: veg PNGs (pre-rotated, glow baked in) centred on the Figma bounding boxes.
    A = intro, B = drag end (--drag), C = revealed (--reveal) */
 .veg-salt {
-    left: calc(31.791% + 11.156% * var(--drag) + -0.052% * var(--reveal));
-    top: calc(75.944% + -8.614% * var(--drag) + 8.493% * var(--reveal) + 44.997% * var(--menu) + 42.307% * var(--leave));
+    left: calc(28.152% + 14.646% * var(--drag) + -0.052% * var(--reveal));
+    top: calc(74.216% + -7.956% * var(--drag) + 8.493% * var(--reveal) + 44.997% * var(--menu) + 42.307% * var(--leave));
     width: 9.115%;
 }
 .veg-orange {
-    left: calc(5.117% + 26.121% * var(--drag) + 0.0% * var(--reveal));
-    top: calc(15.579% + 4.922% * var(--drag) + 8.719% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
+    left: calc(3.348% + 27.583% * var(--drag) + 0.0% * var(--reveal));
+    top: calc(13.184% + 8.534% * var(--drag) + 8.719% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
     width: 13.646%;
 }
 .veg-chilli {
-    left: calc(22.207% + 18.249% * var(--drag) + 0.0% * var(--reveal));
-    top: calc(81.956% + -19.319% * var(--drag) + 8.824% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
+    left: calc(20.185% + 21.318% * var(--drag) + 0.0% * var(--reveal));
+    top: calc(66.129% + -8.824% * var(--drag) + 8.824% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
     width: 10.729%;
+    rotate: 115deg;
 }
 .veg-bellpepper {
-    left: calc(19.4% + 19.439% * var(--drag) + 0.0% * var(--reveal));
-    top: calc(0.216% + 7.295% * var(--drag) + 8.719% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
+    left: calc(23.885% + 14.809% * var(--drag) + 0.0% * var(--reveal));
+    top: calc(-1.894% + 10.994% * var(--drag) + 8.719% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
     width: 12.604%;
 }
-.veg-flower {
-    left: calc(21.131% + 21.696% * var(--drag) + 0.0% * var(--reveal));
-    top: calc(29.977% + -0.026% * var(--drag) + 8.618% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
-    width: 8.854%;
-}
-.veg-lemon {
-    left: calc(23.249% + 20.59% * var(--drag) + 0.052% * var(--reveal));
-    top: calc(60.619% + -13.846% * var(--drag) + 8.918% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
-    width: 7.76%;
+.veg-lettuce {
+    left: calc(14.492% + 22.132% * var(--drag) + 0.0% * var(--reveal));
+    top: calc(32.162% + 1.880% * var(--drag) + 8.618% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
+    width: 16.094%;
 }
 .veg-zucinni {
-    left: calc(1.162% + 25.47% * var(--drag) + 0.052% * var(--reveal));
-    top: calc(47.997% + -8.651% * var(--drag) + 8.719% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
+    left: calc(3.286% + 23.922% * var(--drag) + 0.052% * var(--reveal));
+    top: calc(50.387% + -12.585% * var(--drag) + 8.719% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
     width: 18.49%;
 }
-.veg-onion {
-    left: calc(12.89% + 22.908% * var(--drag) + 0.0% * var(--reveal));
-    top: calc(47.191% + -6.991% * var(--drag) + 8.82% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
-    width: 11.354%;
+.veg-smalllemon {
+    left: calc(20.094% + 24.898% * var(--drag) + 0.0% * var(--reveal));
+    top: calc(19.782% + 7.233% * var(--drag) + 8.82% * var(--reveal) + 46.728% * var(--menu) + 43.934% * var(--leave));
+    width: 6.354%;
 }
 
 /* Hindi / Gujarati need more leading than English. */

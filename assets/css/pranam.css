@@ -37,7 +37,8 @@
     white-space: nowrap;
 }
 
-/* Circle behind the video; ::before gives it a square shape without a fixed height. */
+/* The video itself is the circle: it fills the round window, no disc or fade mask behind it.
+   ::before gives it a square shape without a fixed height. */
 
 .pranam-video {
     position: absolute;
@@ -46,11 +47,6 @@
     transform: translate(-50%, -50%);
     width: 28vw;
     border-radius: 50%;
-    background-color: #f6f6f6;
-    background-image: url("../images/pranam-bg-1.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
     overflow: hidden;
     z-index: 5;
 }
@@ -61,14 +57,26 @@
     padding-top: 100%;
 }
 
-/* The video is cropped to a near-square window (cover) and its edges fade out. */
+/* #FFA600 ring drawn over the edge of the video */
+.pranam-video::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border: 0.45vw solid #ffa600;
+    border-radius: 50%;
+    z-index: 2;
+    pointer-events: none;
+}
 
 .pranam-video-crop {
     position: absolute;
-    top: 8.5%;
-    left: 5%;
-    width: 82%;
-    height: 83%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     overflow: hidden;
 }
 
@@ -77,28 +85,6 @@
     height: 100%;
     object-fit: cover;
     display: block;
-    mask-image:
-        linear-gradient(to bottom,
-            transparent 0%,
-            rgba(0, 0, 0, 0.8) 2%,
-            rgba(0, 0, 0, 0.95) 4%,
-            black 6%,
-            black 90%,
-            rgba(0, 0, 0, 0.95) 96%,
-            rgba(0, 0, 0, 0.8) 98%,
-            transparent 100%),
-        linear-gradient(to right,
-            transparent 0%,
-            rgba(0, 0, 0, 0.8) 2%,
-            rgba(0, 0, 0, 0.95) 4%,
-            black 6%,
-            black 90%,
-            rgba(0, 0, 0, 0.95) 96%,
-            rgba(0, 0, 0, 0.8) 98%,
-            transparent 100%);
-    mask-composite: intersect;
-    mask-repeat: no-repeat;
-    mask-size: 100% 100%;
 }
 
 /* Home button under the frame */
