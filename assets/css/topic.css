@@ -48,6 +48,18 @@
     display: block;
 }
 
+/* These two videos have a thin black strip along their bottom edge; a slight zoom from the top pushes it out of the window. */
+
+.image-swiper .swiper-slide {
+    overflow: hidden;
+}
+
+.slide-video[src$="/2/2.mp4"],
+.slide-video[src$="/2/4.mp4"] {
+    transform: scale(1.02);
+    transform-origin: 50% 0;
+}
+
 /* ---------- Prev / next arrows ---------- */
 
 .btn-prev,
